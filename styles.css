@@ -1058,6 +1058,196 @@ ul {
     outline-offset: 2px;
 }
 
+/* --- CÓMO ES EL CAMINO --- */
+.camino {
+    padding: 90px 24px;
+    background: var(--beige-bg);
+}
+
+.camino__container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.camino__header {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 56px;
+}
+
+.camino__eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--terracota);
+    margin-bottom: 14px;
+}
+
+.camino__title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400;
+    letter-spacing: -0.035em;
+    color: var(--green-deep);
+    margin-bottom: 16px;
+    line-height: 1.02;
+}
+
+.camino__title em {
+    color: var(--terracota);
+    font-style: italic;
+}
+
+.camino__subtitle {
+    font-size: 1.125rem;
+    color: var(--green-body);
+    line-height: 1.7;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.camino__pasos {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    position: relative;
+}
+
+.camino__pasos::before {
+    content: "";
+    position: absolute;
+    top: 24px;
+    left: calc(12.5% + 24px);
+    right: calc(12.5% + 24px);
+    height: 1px;
+    background: rgba(175, 77, 53, 0.35);
+    z-index: 0;
+}
+
+.camino__paso {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.camino__numero {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: var(--terracota);
+    color: var(--beige-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    line-height: 1;
+}
+
+.camino__paso-titulo {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--green-deep);
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.camino__paso-texto {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: var(--green-body);
+    max-width: 28ch;
+    margin: 0 auto;
+}
+
+.camino__cierre {
+    margin-top: 48px;
+    text-align: center;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--green-deep);
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.camino__cierre-sep {
+    color: var(--terracota);
+    font-weight: 700;
+}
+
+.camino__cta {
+    margin-top: 28px;
+    text-align: center;
+}
+
+@media (max-width: 860px) {
+    .camino__pasos {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .camino__pasos::before {
+        top: 24px;
+        bottom: 24px;
+        left: 24px;
+        right: auto;
+        width: 1px;
+        height: auto;
+    }
+
+    .camino__paso {
+        display: grid;
+        grid-template-columns: 48px 1fr;
+        gap: 16px;
+        text-align: left;
+        align-items: start;
+    }
+
+    .camino__numero {
+        margin: 0;
+    }
+
+    .camino__paso-texto {
+        max-width: none;
+        margin: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .camino {
+        padding: 70px 20px;
+    }
+
+    .camino__header {
+        margin-bottom: 40px;
+    }
+
+    .camino__subtitle,
+    .camino__paso-texto,
+    .camino__cierre {
+        font-size: 1rem;
+    }
+
+    .camino__cierre {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .camino__cierre-sep {
+        display: none;
+    }
+}
+
 /* --- ¿NO SABÉS CUÁL NECESITÁS? --- */
 .services-fallback {
     margin-top: 64px;
