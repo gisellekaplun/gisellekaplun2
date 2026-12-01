@@ -429,6 +429,29 @@ document.addEventListener("DOMContentLoaded", function () {
 
     arrancar();
 
+    // --- Camino timeline (acordeón) ---
+    var caminoHeaders = document.querySelectorAll('.camino__step-header');
+    if (caminoHeaders.length) {
+        caminoHeaders.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var item = btn.closest('.camino__item');
+                var timeline = btn.closest('.camino__timeline');
+                var isOpen = item.classList.contains('is-open');
+
+                timeline.querySelectorAll('.camino__item.is-open').forEach(function (openItem) {
+                    openItem.classList.remove('is-open');
+                    var openBtn = openItem.querySelector('.camino__step-header');
+                    if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+                });
+
+                if (!isOpen) {
+                    item.classList.add('is-open');
+                    btn.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+    }
+
     // --- Lucide Icons ---
     if (window.lucide) {
         lucide.createIcons();
