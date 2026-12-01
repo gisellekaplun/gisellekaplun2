@@ -508,7 +508,7 @@ ul {
     padding: 6px 16px;
     background: var(--mint-soft);
     color: var(--green-deep);
-    font-size: 0.8rem;
+    font-size: var(--fs-eyebrow);
     font-weight: 600;
     border-radius: var(--radius-xl);
     text-transform: uppercase;
@@ -2293,7 +2293,7 @@ ul {
 
     .hero {
         min-height: auto;
-        padding: 184px 24px 60px;
+        padding: 184px var(--section-px) 60px;
     }
 
     .hero__descriptor {
