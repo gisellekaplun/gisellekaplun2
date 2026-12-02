@@ -1515,15 +1515,15 @@ ul {
 
 .testimonios__grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
     align-items: stretch;
 }
 
 .testimonio-card {
     background: var(--white);
     border-radius: var(--radius-lg);
-    padding: 28px 24px;
+    padding: 22px 18px;
     border: 1px solid var(--mint);
     display: flex;
     flex-direction: column;
@@ -1534,26 +1534,26 @@ ul {
 .testimonio-card__stars {
     display: flex;
     gap: 2px;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
     color: var(--terracota);
-    font-size: 0.9rem;
+    font-size: 0.8rem;
     letter-spacing: 1.5px;
 }
 
 .testimonio-card__quote {
-    font-size: var(--fs-body-sm);
+    font-size: 0.82rem;
     color: var(--green-body);
-    line-height: 1.7;
+    line-height: 1.6;
     flex-grow: 1;
 }
 
 .testimonio-card__author {
     font-family: var(--font-heading);
-    font-size: 1.0625rem;
+    font-size: 0.95rem;
     font-weight: 400;
     color: var(--green-deep);
-    margin-top: 16px;
-    padding-top: 14px;
+    margin-top: 12px;
+    padding-top: 12px;
     border-top: 1px solid var(--mint-soft);
 }
 
@@ -2201,6 +2201,10 @@ ul {
 /* --- RESPONSIVE --- */
 @media (max-width: 1100px) {
     .servicios__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonios__grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
