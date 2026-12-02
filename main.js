@@ -457,3 +457,41 @@ document.addEventListener("DOMContentLoaded", function () {
         lucide.createIcons();
     }
 });
+
+/* ============ CARRUSEL TESTIMONIOS (scroll horizontal con snap) ============ */
+document.addEventListener("DOMContentLoaded", function () {
+    var viewport = document.getElementById("testimoniosViewport");
+    var track = document.getElementById("testimoniosTrack");
+    var prev = document.getElementById("testimoniosPrev");
+    var next = document.getElementById("testimoniosNext");
+    if (!viewport || !track || !prev || !next) return;
+
+    function paso() {
+        var card = track.querySelector(".testimonio-card");
+        if (!card) return 0;
+        var gap = parseFloat(getComputedStyle(track).columnGap) || 20;
+        return card.getBoundingClientRect().width + gap;
+    }
+
+    function actualizar() {
+        var max = viewport.scrollWidth - viewport.clientWidth;
+        prev.disabled = viewport.scrollLeft <= 8;
+        next.disabled = viewport.scrollLeft >= max - 8;
+    }
+
+    function mover(dir) {
+        viewport.scrollBy({ left: dir * paso(), behavior: "smooth" });
+    }
+
+    next.addEventListener("click", function () { mover(1); });
+    prev.addEventListener("click", function () { mover(-1); });
+
+    track.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowRight") { e.preventDefault(); mover(1); }
+        if (e.key === "ArrowLeft") { e.preventDefault(); mover(-1); }
+    });
+
+    viewport.addEventListener("scroll", actualizar, { passive: true });
+    window.addEventListener("resize", actualizar);
+    actualizar();
+});
