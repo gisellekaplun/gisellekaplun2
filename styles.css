@@ -335,6 +335,11 @@ ul {
     color: var(--green-deep);
 }
 
+.hero__statement em {
+    color: var(--terracota);
+    font-style: italic;
+}
+
 .hero__accent {
     color: var(--mint);
 }
