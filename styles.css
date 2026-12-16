@@ -625,6 +625,9 @@ ul {
 
 .como-trabajo__pilar {
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .como-trabajo__icon {
@@ -657,15 +660,96 @@ ul {
     margin: 0 auto;
 }
 
+.como-trabajo__pilar-frase {
+    font-size: 1.0625rem;
+    line-height: 1.5;
+    color: var(--beige-bg);
+    max-width: 30ch;
+    margin: 0 auto 18px;
+}
+
+.como-trabajo__chips {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.como-trabajo__chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 14px;
+    border: 1px solid rgba(175, 77, 53, 0.75);
+    border-radius: 999px;
+    background: rgba(245, 237, 225, 0.06);
+    color: var(--beige-bg);
+    font-size: 0.9375rem;
+    line-height: 1.2;
+    font-weight: 500;
+    cursor: default;
+    user-select: none;
+}
+
 .como-trabajo__transicion {
     margin-top: 48px;
     text-align: center;
     font-size: 1.0625rem;
     line-height: 1.6;
     color: var(--beige-bg);
-    max-width: 760px;
+    max-width: 860px;
     margin-left: auto;
     margin-right: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 14px;
+}
+
+.como-trabajo__etapas {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px 10px;
+}
+
+.como-trabajo__etapa-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid rgba(245, 237, 225, 0.45);
+    border-radius: 999px;
+    color: var(--beige-bg);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    background: rgba(245, 237, 225, 0.04);
+    transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.como-trabajo__etapa-link:hover {
+    background: rgba(245, 237, 225, 0.12);
+    border-color: var(--terracota-ink);
+    color: var(--beige-bg);
+}
+
+.como-trabajo__etapa-link:focus-visible {
+    outline: 2px solid var(--terracota-ink);
+    outline-offset: 3px;
+}
+
+.como-trabajo__etapa-sep {
+    color: var(--terracota-ink);
+    font-size: 1rem;
+    line-height: 1;
 }
 
 @media (max-width: 860px) {
@@ -689,7 +773,7 @@ ul {
     }
 
     .como-trabajo__subtitle,
-    .como-trabajo__pilar-texto {
+    .como-trabajo__pilar-frase {
         font-size: 1rem;
     }
 
