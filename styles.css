@@ -1370,6 +1370,22 @@ ul {
     color: var(--green-body);
 }
 
+.camino__lista {
+    margin: 0;
+    padding: 8px 0 0 20px;
+    font-size: var(--fs-body);
+    line-height: 1.6;
+    color: var(--green-body);
+}
+
+.camino__lista li {
+    padding-left: 4px;
+}
+
+.camino__lista li + li {
+    margin-top: 4px;
+}
+
 .camino__cierre {
     margin-top: 3rem;
     text-align: center;
