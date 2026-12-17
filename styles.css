@@ -1386,38 +1386,13 @@ ul {
     margin-top: 4px;
 }
 
-.camino__cierre {
-    margin-top: 3rem;
-    text-align: center;
-    font-size: var(--fs-body);
-    line-height: 1.6;
-    color: var(--green-deep);
-    font-weight: 600;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-    flex-wrap: wrap;
-}
-
-.camino__cierre-sep {
-    color: var(--terracota);
-    font-weight: 700;
-}
-
-.camino__cta {
-    margin-top: 28px;
-    text-align: center;
-}
-
 @media (max-width: 768px) {
     .camino__step-title {
         font-size: 1.2rem;
     }
 
     .camino__step-body p,
-    .camino__subtitle,
-    .camino__cierre {
+    .camino__subtitle {
         font-size: 1rem;
     }
 }
@@ -1448,15 +1423,6 @@ ul {
 
     .camino__step-header {
         padding: 16px;
-    }
-
-    .camino__cierre {
-        flex-direction: column;
-        gap: 4px;
-    }
-
-    .camino__cierre-sep {
-        display: none;
     }
 }
 
