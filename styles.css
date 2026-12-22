@@ -1200,9 +1200,8 @@ ul {
 
 /* --- CÓMO ES EL CAMINO --- */
 .camino {
-    margin-top: 4rem;
-    padding: 0;
-    background: transparent;
+    padding: var(--section-py) var(--section-px);
+    background: var(--beige-bg);
 }
 
 .camino__container {
@@ -1432,8 +1431,13 @@ ul {
 }
 
 /* --- ¿NO SABÉS CUÁL NECESITÁS? --- */
+.services-fallback-section {
+    padding: 0 var(--section-px) var(--section-py);
+    background: var(--beige-warm);
+}
+
 .services-fallback {
-    margin-top: 64px;
+    margin-top: 0;
     padding: 48px 32px;
     background-color: var(--green-deep);
     border: none;
@@ -1474,7 +1478,7 @@ ul {
 /* --- EQUIPO --- */
 .equipo {
     padding: var(--section-py) var(--section-px);
-    background: var(--beige-bg);
+    background: var(--beige-warm);
 }
 
 .equipo__container {
