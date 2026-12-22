@@ -507,6 +507,11 @@ ul {
     width: 100%;
 }
 
+.contacto .btn--primary,
+.contacto .btn--primary:hover {
+    color: var(--white);
+}
+
 /* --- SECTION HEADERS --- */
 .section-tag {
     display: inline-block;
